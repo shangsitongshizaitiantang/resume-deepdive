@@ -4,7 +4,7 @@
 
 # Resume DeepDive 简历深挖
 
-### 「面试官还没开口，问题全部暴露」
+### 「问题全部暴露！」
 
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blue.svg)](#安装)
